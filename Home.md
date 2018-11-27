@@ -1,1 +1,1 @@
-Welcome to the Island-Voiz wiki!
+RiQue welcomes you to his wiki!
